@@ -1,0 +1,7 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "my-car",
+  "name": "My Car",
+  "version": "1.0.0",
+  "entry": "scripts/main.luau"
+}

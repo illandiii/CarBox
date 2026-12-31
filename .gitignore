@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.obj
+*.pdb
+*.exe
+*.dll
+*.asi
+*.rpf
+*.zft
+*.zmt
+*.zdr
+*.log
+native/out/
+setup/out/
+third_party/

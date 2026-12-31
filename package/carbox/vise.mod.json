@@ -1,0 +1,8 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "carbox",
+  "name": "CarBox",
+  "version": "0.8.0",
+  "entry": "scripts/main.luau",
+  "plugins": ["plugins/phone-canvas.asi"]
+}

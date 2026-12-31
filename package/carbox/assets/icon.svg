@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<clipPath id="c"><circle cx="128" cy="128" r="128"/></clipPath><g clip-path="url(#c)">
+<circle cx="128" cy="128" r="128" fill="#F2B705"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M8 0L17 0L17 256L8 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M30 0L39 0L39 256L30 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M52 0L61 0L61 256L52 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M74 0L83 0L83 256L74 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M96 0L105 0L105 256L96 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M118 0L127 0L127 256L118 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M140 0L149 0L149 256L140 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M162 0L171 0L171 256L162 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M184 0L193 0L193 256L184 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M206 0L215 0L215 256L206 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M228 0L237 0L237 256L228 256Z"/>
+<path fill="#DBA400" fill-rule="evenodd" d="M250 0L259 0L259 256L250 256Z"/>
+<path fill="#15181B" fill-rule="evenodd" d="M64 50L192 50L204 62L204 202L192 214L64 214L52 202L52 62Z"/>
+<path fill="#F2B705" fill-rule="evenodd" d="M70 62L186 62L192 68L192 196L186 202L70 202L64 196L64 68Z"/>
+<path fill="#15181B" fill-rule="evenodd" d="M70 68L186 68L186 202L70 202Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M96 104L160 104L176 138L80 138Z"/>
+<path fill="#3A434B" fill-rule="evenodd" d="M102 111L154 111L166 137L90 137Z"/>
+<path fill="#5A626A" fill-rule="evenodd" d="M76 172L90 172L96 178L96 198L90 204L76 204L70 198L70 178Z"/>
+<path fill="#5A626A" fill-rule="evenodd" d="M166 172L180 172L186 178L186 198L180 204L166 204L160 198L160 178Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M76 134L180 134L194 148L194 178L186 186L70 186L62 178L62 148Z"/>
+<path fill="#F2B705" fill-rule="evenodd" d="M72 146L102 150L102 160L72 158Z"/>
+<path fill="#F2B705" fill-rule="evenodd" d="M184 146L154 150L154 160L184 158Z"/>
+<path fill="#15181B" fill-rule="evenodd" d="M113 160L143 160L148 165L148 171L143 176L113 176L108 171L108 165Z"/>
+</g></svg>
